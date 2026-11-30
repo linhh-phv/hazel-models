@@ -1,0 +1,12 @@
+# hazel-models
+
+Model files downloaded on first use by the Hazel iPhone app. Photos never leave the device — the app only downloads these
+files, verifies their SHA-256, and runs them on-device.
+
+Files are attached to the [`models` release](https://github.com/linhh-phv/hazel-models/releases/tag/models).
+
+| File | Model | Bytes | SHA-256 |
+| --- | --- | --- | --- |
+| `deblur-1.aar` | NAFNet-REDS-width64, converted to Core ML (`HazelDeblur.mlmodelc`, Apple Archive) | 64046429 | `c543bbc151d3a50d831a1046b152f058ab5ae0c81c735e3320b8c1b293af8d74` |
+
+Third-party licenses and attributions: [NOTICE.md](NOTICE.md).
