@@ -54,3 +54,32 @@ re-expressed as an equivalent matrix DFT for Core ML; no other change to the net
 Trained on **Places2** (Places365-Challenge — B. Zhou et al., "Places: A 10 Million Image Database for Scene Recognition",
 TPAMI 2017, <http://places2.csail.mit.edu/>).
 
+## GFPGAN — `faceRestore-1.aar`
+
+Converted from the `GFPGANv1.4.pth` weights (release `v1.3.0`) of <https://github.com/TencentARC/GFPGAN> (X. Wang et al.,
+"Towards Real-World Blind Face Restoration with Generative Facial Prior", CVPR 2021), using the repository's "clean"
+architecture, under the repository's license (Apache License 2.0, except for the third-party components listed in it; the
+clean v1.4 model does not use NVIDIA's StyleGAN2 CUDA code). The modulated convolution is re-expressed in its equivalent
+non-fused form and the weights are quantized to 8 bits for Core ML; no other change to the network.
+
+    Tencent is pleased to support the open source community by making GFPGAN available.
+
+    Copyright (C) 2021 THL A29 Limited, a Tencent company.  All rights reserved.
+
+    GFPGAN is licensed under the Apache License Version 2.0 except for the third-party components listed below.
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+Trained on **FFHQ** (Flickr-Faces-HQ — T. Karras et al., NVIDIA, <https://github.com/NVlabs/ffhq-dataset>), whose dataset
+compilation is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Hazel offers the
+feature using this model free of charge.
