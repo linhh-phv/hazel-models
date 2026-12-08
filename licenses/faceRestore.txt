@@ -1,0 +1,27 @@
+Hazel model file: faceRestore (HazelFaceRestore.mlmodelc)
+Based on GFPGAN v1.4 (https://github.com/TencentARC/GFPGAN, weights GFPGANv1.4.pth of release v1.3.0, "clean"
+architecture) — X. Wang et al., "Towards Real-World Blind Face Restoration with Generative Facial Prior", CVPR 2021.
+Modified by Hazel: converted to Core ML (512x512, fp16, 8-bit weights); the modulated convolution is re-expressed
+in its equivalent non-fused form; no other change to the network.
+Trained on FFHQ (Flickr-Faces-HQ — T. Karras et al., NVIDIA, https://github.com/NVlabs/ffhq-dataset), whose
+dataset compilation is licensed under CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Hazel offers the feature using this model free of charge. The third-party components listed in GFPGAN's
+LICENSE (NVIDIA StyleGAN2 CUDA code, DFDNet) are not part of this file.
+
+Tencent is pleased to support the open source community by making GFPGAN available.
+
+Copyright (C) 2021 THL A29 Limited, a Tencent company.  All rights reserved.
+
+GFPGAN is licensed under the Apache License Version 2.0 except for the third-party components listed below.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.

@@ -1,0 +1,98 @@
+{
+  "$comment": "Source of truth for every file Hazel downloads from this repository's `models` release. NOTICE.md is the human-readable view of the same data; the Hazel app repo keeps a byte-identical copy at src/features/downloads/model-licenses.json (its tests check it against the app's download catalog). commercial: yes | no | gray. freeFeatureOnly: true = the feature using this file must stay free (non-commercial or unclear data terms).",
+  "schemaVersion": 1,
+  "models": [
+    {
+      "id": "deblur",
+      "version": 1,
+      "file": "deblur-1.aar",
+      "bytes": 64046429,
+      "sha256": "c543bbc151d3a50d831a1046b152f058ab5ae0c81c735e3320b8c1b293af8d74",
+      "name": "NAFNet-REDS-width64",
+      "feature": "Sharpen AI (motion deblur)",
+      "source": {
+        "repo": "https://github.com/megvii-research/NAFNet",
+        "weights": "NAFNet-REDS-width64.pth (Google Drive link in the repository README), sha256 175fe8b3cdf3abedfbc87769779c3d9f491e05bb2e73ea9d627883f90a4b2df3",
+        "paper": "L. Chen et al., \"Simple Baselines for Image Restoration\", ECCV 2022"
+      },
+      "codeLicense": "MIT",
+      "weightsLicense": "MIT",
+      "trainingData": [
+        {
+          "name": "REDS",
+          "license": "CC-BY-4.0",
+          "url": "https://seungjunnah.github.io/Datasets/reds.html"
+        }
+      ],
+      "commercial": "yes",
+      "commercialNote": "MIT code and weights; REDS is CC BY 4.0, commercial use allowed with attribution.",
+      "freeFeatureOnly": false,
+      "modifications": "Converted to Core ML (fp16, 8-bit palettized weights); network unchanged.",
+      "attribution": "Copyright (c) 2022 megvii-model. Trained on the REDS dataset (Nah et al., CVPR Workshops 2019), licensed under CC BY 4.0.",
+      "licenseFiles": ["licenses/deblur.txt"],
+      "licensesReviewed": "2026-11-29"
+    },
+    {
+      "id": "inpaint",
+      "version": 1,
+      "file": "inpaint-1.aar",
+      "bytes": 96503275,
+      "sha256": "4390e6858a664fb1bb48a503f4ba9bc62f316bac3e580795b4f4f5bf9739acc5",
+      "name": "LaMa big-lama",
+      "feature": "Object / people removal (large areas)",
+      "source": {
+        "repo": "https://github.com/advimman/lama",
+        "commit": "786f5936",
+        "weights": "big-lama.zip (Hugging Face smartywu/big-lama, revision 05cb2be7), best.ckpt sha256 fccb7adf…d423",
+        "paper": "R. Suvorov et al., \"Resolution-robust Large Mask Inpainting with Fourier Convolutions\", WACV 2022"
+      },
+      "codeLicense": "Apache-2.0",
+      "weightsLicense": "Apache-2.0",
+      "trainingData": [
+        {
+          "name": "Places2 (Places365-Challenge)",
+          "license": "LicenseRef-research-only",
+          "url": "http://places2.csail.mit.edu/"
+        }
+      ],
+      "commercial": "gray",
+      "commercialNote": "Apache-2.0 code and weights, but Places2 is distributed for research / non-commercial use; whether those terms bind trained weights is unsettled.",
+      "freeFeatureOnly": true,
+      "modifications": "Converted to Core ML (512x512, fp16); the Fourier-convolution FFT re-expressed as an equivalent matrix DFT; network unchanged.",
+      "attribution": "Copyright [2021] Samsung Research. Licensed under the Apache License, Version 2.0.",
+      "licenseFiles": ["licenses/inpaint.txt", "licenses/Apache-2.0.txt"],
+      "licensesReviewed": "2026-11-30"
+    },
+    {
+      "id": "faceRestore",
+      "version": 1,
+      "file": "faceRestore-1.aar",
+      "bytes": 79112525,
+      "sha256": "161d2776176a506d6c369f5704b0338de802f8281ebb2f0b1034f3bc851ead75",
+      "name": "GFPGAN v1.4",
+      "feature": "Sharpen > Face (face restoration)",
+      "source": {
+        "repo": "https://github.com/TencentARC/GFPGAN",
+        "release": "v1.3.0",
+        "weights": "GFPGANv1.4.pth, sha256 e2cd4703ab14f4d01fd1383a8a8b266f9a5833dacee8e6a79d3bf21a1b6be5ad",
+        "paper": "X. Wang et al., \"Towards Real-World Blind Face Restoration with Generative Facial Prior\", CVPR 2021"
+      },
+      "codeLicense": "Apache-2.0",
+      "weightsLicense": "Apache-2.0",
+      "trainingData": [
+        {
+          "name": "FFHQ (Flickr-Faces-HQ)",
+          "license": "CC-BY-NC-SA-4.0",
+          "url": "https://github.com/NVlabs/ffhq-dataset"
+        }
+      ],
+      "commercial": "gray",
+      "commercialNote": "Apache-2.0 code (clean architecture, no NVIDIA CUDA code) and weights; FFHQ is CC BY-NC-SA 4.0 and whether that binds trained weights is unsettled.",
+      "freeFeatureOnly": true,
+      "modifications": "Converted to Core ML (512x512, fp16, 8-bit weights); modulated convolution re-expressed in its equivalent non-fused form; network unchanged.",
+      "attribution": "Copyright (C) 2021 THL A29 Limited, a Tencent company. Trained on the FFHQ dataset (NVIDIA), licensed under CC BY-NC-SA 4.0.",
+      "licenseFiles": ["licenses/faceRestore.txt", "licenses/Apache-2.0.txt"],
+      "licensesReviewed": "2026-12-02"
+    }
+  ]
+}
