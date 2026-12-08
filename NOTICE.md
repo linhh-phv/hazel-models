@@ -72,6 +72,27 @@ only. GPL / AGPL / LGPL and research-only licenses on code or weights are not ac
 | Required attribution | Copyright (C) 2021 THL A29 Limited, a Tencent company. Trained on the FFHQ dataset (NVIDIA), licensed under CC BY-NC-SA 4.0. |
 | License files | [`licenses/faceRestore.txt`](licenses/faceRestore.txt), [`licenses/Apache-2.0.txt`](licenses/Apache-2.0.txt) (reviewed 2026-12-02) |
 
+## Background scenes (CC0) — `scene-<id>-<version>.jpg`
+
+Product-photo backgrounds rendered by Hazel in Blender from CC0 textures (ambientCG) and CC0 HDRIs (Poly Haven) or
+Blender's procedural sky. The rendered images are released under **CC0 1.0** — no attribution required; sources are
+listed anyway. Commercial use: **yes**. Notice: [`licenses/scenes.txt`](licenses/scenes.txt).
+
+| File | Bytes | SHA-256 | Sources |
+| --- | --- | --- | --- |
+| `scene-go-soi-1.jpg` | 167248 | `c4b44c53864c22c41b8444895c3d9605b1345487e33d62e51b5f925283cba120` | [Wood048](https://ambientcg.com/a/Wood048), [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-go-oc-cho-1.jpg` | 211397 | `8831ea1ed6f65fbbab9dda56167da4734df78e6cc6537ebf7a95771898c7a0be` | [Wood051](https://ambientcg.com/a/Wood051), [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-travertine-1.jpg` | 124314 | `8290b9798b5f3c9ac3d45701538ab163df811b14409d0a1a2d0677a92da7c4e4` | [Travertine009](https://ambientcg.com/a/Travertine009), [Plaster007](https://ambientcg.com/a/Plaster007), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-cam-thach-1.jpg` | 110712 | `e3364ed5d7dae361a380635f328cff13b068c303a0a58d18a459e412deac9d51` | [Marble012](https://ambientcg.com/a/Marble012), [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-cat-bien-1.jpg` | 83445 | `7cd37ccc68f7fefb3b8852297e8475b47fb8e16b50788463b544bc83d43fa5e1` | [Ground097](https://ambientcg.com/a/Ground097), [Blender Sky Texture](https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/sky.html) |
+| `scene-tuong-dat-1.jpg` | 140870 | `901ef87903d1f05b6f91cf03af4ae817614eacb6af6a0541b3cb5ac42c2b2f9e` | [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-vai-linen-1.jpg` | 242422 | `424ce2749ac4660e427b2ebc7a1994ce3856c419d1b3283fc433dae24b6d434c` | [Fabric061](https://ambientcg.com/a/Fabric061), [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-gach-men-1.jpg` | 78562 | `fce9388c8359a2aafeb2ebac2ccdf2b0a5bd16f5e26cc634634554b1ed358843` | [Tiles107](https://ambientcg.com/a/Tiles107), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-giay-kraft-1.jpg` | 62344 | `749937b39c07ad299c744fe67f0b7c5e7b90ca379624db6226f9a0e37e14e81a` | [Paper005](https://ambientcg.com/a/Paper005), [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-be-tong-1.jpg` | 145847 | `9306bdb1af93c8bd237f175f1bdd00c15441c577616091357d2e6cf9d10579c8` | [Concrete034](https://ambientcg.com/a/Concrete034), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-terrazzo-1.jpg` | 117948 | `0b0b997714148e729cc0fa4071c5c00fc420d4a68c659af92a1ffb64cacfe310` | [Terrazzo013](https://ambientcg.com/a/Terrazzo013), [Plaster001](https://ambientcg.com/a/Plaster001), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+| `scene-nang-qua-rem-1.jpg` | 148467 | `ea256c3dda64407fd9a0b12cc7b0e7b8b19919139fd70cc1def65009378a2862` | [PaintedPlaster017](https://ambientcg.com/a/PaintedPlaster017), [photo_studio_loft_hall](https://polyhaven.com/a/photo_studio_loft_hall) |
+
 ## Template for the next file
 
 Copy this section into `models.json` as a new entry (fields as above), put the notice in `licenses/<id>.txt` (plus the

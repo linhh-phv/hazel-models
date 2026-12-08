@@ -1,0 +1,11 @@
+Hazel background scenes (scene-<id>-<version>.jpg)
+
+These images were rendered by the Hazel project in Blender (https://www.blender.org) from:
+
+- PBR textures by ambientCG (https://ambientcg.com) — Creative Commons CC0 1.0 Universal;
+- HDRI environments by Poly Haven (https://polyhaven.com) — Creative Commons CC0 1.0 Universal;
+- Blender's procedural Sky Texture (no third-party data).
+
+The rendered images are dedicated to the public domain under CC0 1.0 Universal
+(https://creativecommons.org/publicdomain/zero/1.0/). No attribution is required; the per-file sources are listed in
+models.json and NOTICE.md as a courtesy.

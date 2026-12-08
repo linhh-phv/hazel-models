@@ -1,5 +1,5 @@
 {
-  "$comment": "Source of truth for every file Hazel downloads from this repository's `models` release. NOTICE.md is the human-readable view of the same data; the Hazel app repo keeps a byte-identical copy at src/features/downloads/model-licenses.json (its tests check it against the app's download catalog). commercial: yes | no | gray. freeFeatureOnly: true = the feature using this file must stay free (non-commercial or unclear data terms).",
+  "$comment": "Source of truth for every file Hazel downloads from this repository's `models` release. NOTICE.md is the human-readable view of the same data; the Hazel app repo keeps a byte-identical copy at src/features/downloads/model-licenses.json (its tests check it against the app's download catalog). commercial: yes | no | gray. freeFeatureOnly: true = the feature using this file must stay free (non-commercial or unclear data terms). `assets` = non-model files (CC0 background scenes, JPEG): same release, checked by size + SHA-256 in the app.",
   "schemaVersion": 1,
   "models": [
     {
@@ -93,6 +93,355 @@
       "attribution": "Copyright (C) 2021 THL A29 Limited, a Tencent company. Trained on the FFHQ dataset (NVIDIA), licensed under CC BY-NC-SA 4.0.",
       "licenseFiles": ["licenses/faceRestore.txt", "licenses/Apache-2.0.txt"],
       "licensesReviewed": "2026-12-02"
+    }
+  ],
+  "assets": [
+    {
+      "id": "go-soi",
+      "version": 1,
+      "file": "scene-go-soi-1.jpg",
+      "bytes": 167248,
+      "sha256": "c4b44c53864c22c41b8444895c3d9605b1345487e33d62e51b5f925283cba120",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Wood048",
+          "url": "https://ambientcg.com/a/Wood048",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "go-oc-cho",
+      "version": 1,
+      "file": "scene-go-oc-cho-1.jpg",
+      "bytes": 211397,
+      "sha256": "8831ea1ed6f65fbbab9dda56167da4734df78e6cc6537ebf7a95771898c7a0be",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Wood051",
+          "url": "https://ambientcg.com/a/Wood051",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "travertine",
+      "version": 1,
+      "file": "scene-travertine-1.jpg",
+      "bytes": 124314,
+      "sha256": "8290b9798b5f3c9ac3d45701538ab163df811b14409d0a1a2d0677a92da7c4e4",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Travertine009",
+          "url": "https://ambientcg.com/a/Travertine009",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster007",
+          "url": "https://ambientcg.com/a/Plaster007",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "cam-thach",
+      "version": 1,
+      "file": "scene-cam-thach-1.jpg",
+      "bytes": 110712,
+      "sha256": "e3364ed5d7dae361a380635f328cff13b068c303a0a58d18a459e412deac9d51",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Marble012",
+          "url": "https://ambientcg.com/a/Marble012",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "cat-bien",
+      "version": 1,
+      "file": "scene-cat-bien-1.jpg",
+      "bytes": 83445,
+      "sha256": "7cd37ccc68f7fefb3b8852297e8475b47fb8e16b50788463b544bc83d43fa5e1",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Ground097",
+          "url": "https://ambientcg.com/a/Ground097",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Blender Sky Texture",
+          "url": "https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/sky.html",
+          "license": "procedural"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "tuong-dat",
+      "version": 1,
+      "file": "scene-tuong-dat-1.jpg",
+      "bytes": 140870,
+      "sha256": "901ef87903d1f05b6f91cf03af4ae817614eacb6af6a0541b3cb5ac42c2b2f9e",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "vai-linen",
+      "version": 1,
+      "file": "scene-vai-linen-1.jpg",
+      "bytes": 242422,
+      "sha256": "424ce2749ac4660e427b2ebc7a1994ce3856c419d1b3283fc433dae24b6d434c",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Fabric061",
+          "url": "https://ambientcg.com/a/Fabric061",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "gach-men",
+      "version": 1,
+      "file": "scene-gach-men-1.jpg",
+      "bytes": 78562,
+      "sha256": "fce9388c8359a2aafeb2ebac2ccdf2b0a5bd16f5e26cc634634554b1ed358843",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Tiles107",
+          "url": "https://ambientcg.com/a/Tiles107",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "giay-kraft",
+      "version": 1,
+      "file": "scene-giay-kraft-1.jpg",
+      "bytes": 62344,
+      "sha256": "749937b39c07ad299c744fe67f0b7c5e7b90ca379624db6226f9a0e37e14e81a",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Paper005",
+          "url": "https://ambientcg.com/a/Paper005",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "be-tong",
+      "version": 1,
+      "file": "scene-be-tong-1.jpg",
+      "bytes": 145847,
+      "sha256": "9306bdb1af93c8bd237f175f1bdd00c15441c577616091357d2e6cf9d10579c8",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Concrete034",
+          "url": "https://ambientcg.com/a/Concrete034",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "terrazzo",
+      "version": 1,
+      "file": "scene-terrazzo-1.jpg",
+      "bytes": 117948,
+      "sha256": "0b0b997714148e729cc0fa4071c5c00fc420d4a68c659af92a1ffb64cacfe310",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "Terrazzo013",
+          "url": "https://ambientcg.com/a/Terrazzo013",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "Plaster001",
+          "url": "https://ambientcg.com/a/Plaster001",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
+    },
+    {
+      "id": "nang-qua-rem",
+      "version": 1,
+      "file": "scene-nang-qua-rem-1.jpg",
+      "bytes": 148467,
+      "sha256": "ea256c3dda64407fd9a0b12cc7b0e7b8b19919139fd70cc1def65009378a2862",
+      "kind": "background-scene",
+      "width": 1440,
+      "height": 1920,
+      "license": "CC0-1.0",
+      "sources": [
+        {
+          "id": "PaintedPlaster017",
+          "url": "https://ambientcg.com/a/PaintedPlaster017",
+          "license": "CC0-1.0"
+        },
+        {
+          "id": "photo_studio_loft_hall",
+          "url": "https://polyhaven.com/a/photo_studio_loft_hall",
+          "license": "CC0-1.0"
+        }
+      ],
+      "renderedWith": "Blender 5.1 (Cycles) — hazel repo assets/scenes/tools",
+      "licenseFiles": ["licenses/scenes.txt"],
+      "licensesReviewed": "2026-12-08"
     }
   ]
 }
