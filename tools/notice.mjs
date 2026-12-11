@@ -43,6 +43,22 @@ for (const a of assets) {
   if (!a.licenseFiles?.includes('licenses/scenes.txt')) errors.push(`${where}: licenseFiles must include licenses/scenes.txt`)
 }
 
+// Music tracks (CC0): plain AAC .m4a files, checked by size + SHA-256 in the app.
+const music = registry.music ?? []
+for (const t of music) {
+  const where = t.file ?? t.id
+  if (seen.has(t.file)) errors.push(`${where}: duplicate file`)
+  seen.add(t.file)
+  if (t.file !== `music-${t.id}-${t.version}.m4a`) errors.push(`${where}: file must be music-<id>-<version>.m4a`)
+  if (!/^[0-9a-f]{64}$/.test(t.sha256)) errors.push(`${where}: sha256 must be 64 lowercase hex chars`)
+  if (!Number.isInteger(t.bytes) || t.bytes <= 0) errors.push(`${where}: bytes must be a positive integer`)
+  if (t.license !== 'CC0-1.0') errors.push(`${where}: music must be CC0-1.0 (got ${t.license})`)
+  for (const key of ['title', 'artist', 'licenseEvidence', 'sourceUrl', 'sourceArchiveUrl'])
+    if (!t[key]) errors.push(`${where}: ${key} required`)
+  for (const file of t.licenseFiles ?? []) if (!existsSync(join(ROOT, file))) errors.push(`${where}: missing ${file}`)
+  if (!t.licenseFiles?.includes('licenses/music.txt')) errors.push(`${where}: licenseFiles must include licenses/music.txt`)
+}
+
 const row = (key, value) => `| ${key} | ${value} |`
 function section(m) {
   const s = m.source
@@ -86,6 +102,26 @@ function assetsSection() {
     ...assets.map(
       (a) =>
         `| \`${a.file}\` | ${a.bytes} | \`${a.sha256}\` | ${a.sources.map((s) => `[${s.id}](${s.url})`).join(', ')} |`
+    ),
+    ''
+  ]
+}
+
+function musicSection() {
+  if (!music.length) return []
+  return [
+    '## Music library (CC0) — `music-<id>-<version>.m4a`',
+    '',
+    "60-second excerpts of tracks whose own Free Music Archive page states CC0 1.0 Universal (the exact sentence and an",
+    'Internet Archive copy of each page are in `models.json`). Hazel cut, faded, loudness-normalized (−16 LUFS) and encoded',
+    'them (AAC-LC 128 kbps). No attribution required; listed anyway. Commercial use: **yes**. Notice:',
+    '[`licenses/music.txt`](licenses/music.txt).',
+    '',
+    '| File | Track | Bytes | SHA-256 | Source |',
+    '| --- | --- | --- | --- | --- |',
+    ...music.map(
+      (t) =>
+        `| \`${t.file}\` | ${t.title} — ${t.artist} | ${t.bytes} | \`${t.sha256}\` | [page](${t.sourceUrl}), [archive](${t.sourceArchiveUrl}) |`
     ),
     ''
   ]
@@ -137,6 +173,7 @@ const notice = [
   '',
   ...registry.models.flatMap(section),
   ...assetsSection(),
+  ...musicSection(),
   TEMPLATE
 ].join('\n')
 
@@ -150,8 +187,8 @@ if (process.argv.includes('--check')) {
     console.error('NOTICE.md is stale — run: node tools/notice.mjs')
     process.exit(1)
   }
-  console.log(`ok — ${registry.models.length + assets.length} files`)
+  console.log(`ok — ${registry.models.length + assets.length + music.length} files`)
 } else {
   writeFileSync(path, notice)
-  console.log(`NOTICE.md — ${registry.models.length + assets.length} files`)
+  console.log(`NOTICE.md — ${registry.models.length + assets.length + music.length} files`)
 }

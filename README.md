@@ -24,3 +24,7 @@ on-device.
 **Background scenes** (`scene-<id>-<version>.jpg`, CC0): product-photo backgrounds rendered by Hazel in Blender from CC0
 textures (ambientCG) and CC0 HDRIs (Poly Haven). Plain JPEG files — the app checks size + SHA-256 and copies the scene into
 the project when the user picks it. Listed under `assets` in [`models.json`](models.json) and in [NOTICE.md](NOTICE.md).
+
+**Music library** (`music-<id>-<version>.m4a`, CC0): 60-second excerpts of CC0 tracks from the Free Music Archive, cut and
+loudness-normalized by Hazel. Plain AAC files — the app downloads a track the first time it is needed, checks size +
+SHA-256 and keeps it on the device. Listed under `music` in [`models.json`](models.json) and in [NOTICE.md](NOTICE.md).

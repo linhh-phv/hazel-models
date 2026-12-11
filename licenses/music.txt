@@ -1,0 +1,10 @@
+Hazel music library (music-<id>-<version>.m4a)
+
+Twelve instrumental tracks published on the Free Music Archive (https://freemusicarchive.org) by Loyalty Freak Music,
+Komiku and HoliznaCC0. Each track's own page states that it is licensed under the Creative Commons CC0 1.0 Universal
+Public Domain Dedication (https://creativecommons.org/publicdomain/zero/1.0/); the page URL, an Internet Archive copy of
+that page and the exact license sentence are recorded per file in models.json and NOTICE.md.
+
+Hazel cut a 60-second excerpt of each track, added a 3-second fade-out, normalized loudness to -16 LUFS and encoded it as
+AAC-LC 128 kbps. The excerpts remain dedicated to the public domain under CC0 1.0 Universal. No attribution is required;
+titles and artists are listed as a courtesy and as a record of the source.
