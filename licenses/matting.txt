@@ -1,0 +1,33 @@
+Hazel model file: matting (HazelMatting.mlmodelc)
+Based on ViTMatte-S trained on Composition-1k (https://github.com/hustvl/ViTMatte; weights: pytorch_model.bin of
+Hugging Face hustvl/vitmatte-small-composition-1k, revision 6a58ad76, the official conversion of the repository's
+release) — J. Yao, X. Wang, S. Yang, B. Wang, "ViTMatte: Boosting Image Matting with Pretrained Plain Vision
+Transformers", Information Fusion 2024.
+Modified by Hazel: converted to Core ML (512x512 tile, fp16); the absolute position embeddings are interpolated
+(bicubic) once for the fixed tile size and stored as a constant; no other change to the network.
+Trained on the Adobe Deep Image Matting dataset (Composition-1k — N. Xu, B. Price, S. Cohen, T. Huang, "Deep Image
+Matting", CVPR 2017), distributed for non-commercial research use only; the ViT-S/16 backbone was initialized from
+DINO self-supervised weights pretrained on ImageNet-1k images. Hazel offers the feature using this model free of
+charge.
+
+MIT License
+
+Copyright (c) 2023 Hust Vision Lab
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

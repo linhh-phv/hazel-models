@@ -72,6 +72,26 @@ only. GPL / AGPL / LGPL and research-only licenses on code or weights are not ac
 | Required attribution | Copyright (C) 2021 THL A29 Limited, a Tencent company. Trained on the FFHQ dataset (NVIDIA), licensed under CC BY-NC-SA 4.0. |
 | License files | [`licenses/faceRestore.txt`](licenses/faceRestore.txt), [`licenses/Apache-2.0.txt`](licenses/Apache-2.0.txt) (reviewed 2026-12-02) |
 
+## ViTMatte-S (Composition-1k) — `matting-1.aar`
+
+| | |
+| --- | --- |
+| id / version | `matting` / 1 |
+| File | `matting-1.aar` — 48810689 bytes |
+| SHA-256 | `3e0ae209d4124b74406fa89d0c5b27be6003cf620e4faeed5effe011b5ad87bf` |
+| Used for | Background removal — edge refinement (hair, fur, clothing edges) |
+| Source | <https://github.com/hustvl/ViTMatte> |
+| Weights | pytorch_model.bin (Hugging Face hustvl/vitmatte-small-composition-1k, revision 6a58ad76 — official conversion of the repository's release), sha256 6ec6aed44bc8d8ab7f4d0ff46da3520a534cf5a97a8262404ff6efa9ae33b1e5 |
+| Paper | J. Yao, X. Wang, S. Yang, B. Wang, "ViTMatte: Boosting Image Matting with Pretrained Plain Vision Transformers", Information Fusion 2024 |
+| Code license | `MIT` |
+| Weights license | `MIT` |
+| Training data | Adobe Deep Image Matting dataset (Composition-1k) — `LicenseRef-research-only` (<https://sites.google.com/view/deepimagematting>); ImageNet-1k (DINO ViT-S/16 backbone initialization) — `LicenseRef-research-only` (<https://www.image-net.org/download.php>) |
+| Commercial? | **gray** — MIT code and weights (the Hugging Face card tags the converted weights Apache-2.0), but Composition-1k is distributed for non-commercial research use and the backbone was initialized from ImageNet-pretrained weights; whether those terms bind trained weights is unsettled. |
+| Free feature only | yes |
+| Modified by Hazel | Converted to Core ML (512x512 tile, fp16); absolute position embeddings interpolated once (bicubic) for the fixed tile size; network unchanged. |
+| Required attribution | Copyright (c) 2023 Hust Vision Lab. Licensed under the MIT License. Trained on the Adobe Deep Image Matting dataset (Composition-1k; Xu et al., CVPR 2017). |
+| License files | [`licenses/matting.txt`](licenses/matting.txt) (reviewed 2026-12-11) |
+
 ## Background scenes (CC0) — `scene-<id>-<version>.jpg`
 
 Product-photo backgrounds rendered by Hazel in Blender from CC0 textures (ambientCG) and CC0 HDRIs (Poly Haven) or

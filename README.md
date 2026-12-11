@@ -20,6 +20,7 @@ on-device.
 | `deblur-1.aar` | NAFNet-REDS-width64, converted to Core ML (`HazelDeblur.mlmodelc`) | 64046429 | `c543bbc151d3a50d831a1046b152f058ab5ae0c81c735e3320b8c1b293af8d74` |
 | `inpaint-1.aar` | LaMa big-lama (object removal / inpainting), converted to Core ML (`HazelInpaint.mlmodelc`, 512×512 fp16) | 96503275 | `4390e6858a664fb1bb48a503f4ba9bc62f316bac3e580795b4f4f5bf9739acc5` |
 | `faceRestore-1.aar` | GFPGAN v1.4 (face restoration), converted to Core ML (`HazelFaceRestore.mlmodelc`, 512×512, fp16 with int8 weights) | 79112525 | `161d2776176a506d6c369f5704b0338de802f8281ebb2f0b1034f3bc851ead75` |
+| `matting-1.aar` | ViTMatte-S Composition-1k (background removal edge refinement — hair, fur, clothing edges), converted to Core ML (`HazelMatting.mlmodelc`, 512×512 tile, fp16) | 48810689 | `3e0ae209d4124b74406fa89d0c5b27be6003cf620e4faeed5effe011b5ad87bf` |
 
 **Background scenes** (`scene-<id>-<version>.jpg`, CC0): product-photo backgrounds rendered by Hazel in Blender from CC0
 textures (ambientCG) and CC0 HDRIs (Poly Haven). Plain JPEG files — the app checks size + SHA-256 and copies the scene into
